@@ -60,3 +60,9 @@ You can start running SQL command on the terminal.
 <p>Tips: try <code>.schema</code> to see a list of CREATE TABLE commands for the db.</p>
 
 <p> If you want to go back to tthe original state of db, there is a <code>dump</code> called shiptivity.dump that you can run to restore the data to its unchanged state.
+
+## Analytics deliverables
+
+See [findings and feature ideas](findings.md), the [daily active users chart](daily_active_users.svg), and the [daily card status changes chart](daily_card_status_changes.svg). The queries are in [answer.sql](answer.sql).
+
+To regenerate both SVG charts from the read-only SQLite database, run `python generate_charts.py` from the repository root. This requires Python 3.7 or newer with SQLite 3.25 or newer and uses only the Python standard library. Run the focused checks with `python -m unittest -v`.

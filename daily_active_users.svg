@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="480" viewBox="0 0 1000 480" role="img">
+<title>Daily active users before and after the Kanban release</title>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, sans-serif" fill="#222">
+<text x="70" y="28" font-size="20" font-weight="bold">Daily active users: seven days before and after release</text>
+<text x="70" y="50" font-size="13">Distinct users logging in per UTC day; release 2018-06-02</text>
+<text x="590" y="50" font-size="13" font-weight="bold">Before avg: 6.86  |  After avg: 11.43</text>
+<line x1="70" y1="370.00" x2="910" y2="370.00" stroke="#ddd"/>
+<text x="60" y="374.00" text-anchor="end" font-size="12">0</text>
+<line x1="70" y1="270.00" x2="910" y2="270.00" stroke="#ddd"/>
+<text x="60" y="274.00" text-anchor="end" font-size="12">5</text>
+<line x1="70" y1="170.00" x2="910" y2="170.00" stroke="#ddd"/>
+<text x="60" y="174.00" text-anchor="end" font-size="12">10</text>
+<line x1="70" y1="70.00" x2="910" y2="70.00" stroke="#ddd"/>
+<text x="60" y="74.00" text-anchor="end" font-size="12">15</text>
+<rect x="78.00" y="330.00" width="44.00" height="40.00" fill="#4679b8"><title>2018-05-26: 2 users</title></rect>
+<text x="100.00" y="392" text-anchor="middle" font-size="11">05-26</text>
+<rect x="138.00" y="170.00" width="44.00" height="200.00" fill="#4679b8"><title>2018-05-27: 10 users</title></rect>
+<text x="160.00" y="392" text-anchor="middle" font-size="11">05-27</text>
+<rect x="198.00" y="230.00" width="44.00" height="140.00" fill="#4679b8"><title>2018-05-28: 7 users</title></rect>
+<text x="220.00" y="392" text-anchor="middle" font-size="11">05-28</text>
+<rect x="258.00" y="230.00" width="44.00" height="140.00" fill="#4679b8"><title>2018-05-29: 7 users</title></rect>
+<text x="280.00" y="392" text-anchor="middle" font-size="11">05-29</text>
+<rect x="318.00" y="250.00" width="44.00" height="120.00" fill="#4679b8"><title>2018-05-30: 6 users</title></rect>
+<text x="340.00" y="392" text-anchor="middle" font-size="11">05-30</text>
+<rect x="378.00" y="190.00" width="44.00" height="180.00" fill="#4679b8"><title>2018-05-31: 9 users</title></rect>
+<text x="400.00" y="392" text-anchor="middle" font-size="11">05-31</text>
+<rect x="438.00" y="230.00" width="44.00" height="140.00" fill="#4679b8"><title>2018-06-01: 7 users</title></rect>
+<text x="460.00" y="392" text-anchor="middle" font-size="11">06-01</text>
+<rect x="498.00" y="170.00" width="44.00" height="200.00" fill="#e48038"><title>2018-06-02: 10 users</title></rect>
+<text x="520.00" y="392" text-anchor="middle" font-size="11">06-02</text>
+<rect x="558.00" y="90.00" width="44.00" height="280.00" fill="#e48038"><title>2018-06-03: 14 users</title></rect>
+<text x="580.00" y="392" text-anchor="middle" font-size="11">06-03</text>
+<rect x="618.00" y="170.00" width="44.00" height="200.00" fill="#e48038"><title>2018-06-04: 10 users</title></rect>
+<text x="640.00" y="392" text-anchor="middle" font-size="11">06-04</text>
+<rect x="678.00" y="150.00" width="44.00" height="220.00" fill="#e48038"><title>2018-06-05: 11 users</title></rect>
+<text x="700.00" y="392" text-anchor="middle" font-size="11">06-05</text>
+<rect x="738.00" y="90.00" width="44.00" height="280.00" fill="#e48038"><title>2018-06-06: 14 users</title></rect>
+<text x="760.00" y="392" text-anchor="middle" font-size="11">06-06</text>
+<rect x="798.00" y="130.00" width="44.00" height="240.00" fill="#e48038"><title>2018-06-07: 12 users</title></rect>
+<text x="820.00" y="392" text-anchor="middle" font-size="11">06-07</text>
+<rect x="858.00" y="190.00" width="44.00" height="180.00" fill="#e48038"><title>2018-06-08: 9 users</title></rect>
+<text x="880.00" y="392" text-anchor="middle" font-size="11">06-08</text>
+<line x1="70.00" y1="232.86" x2="490.00" y2="232.86" stroke="#245284" stroke-width="2" stroke-dasharray="6 4"/>
+<line x1="490.00" y1="141.43" x2="910.00" y2="141.43" stroke="#a24a10" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="100.00" y="324.00" text-anchor="middle" font-size="12" stroke="white" stroke-width="3" paint-order="stroke">2</text>
+<text x="160.00" y="164.00" text-anchor="middle" font-size="12" stroke="white" stroke-width="3" paint-order="stroke">10</text>
+<text x="220.00" y="224.00" text-anchor="middle" font-size="12" stroke="white" stroke-width="3" paint-order="stroke">7</text>
+<text x="280.00" y="224.00" text-anchor="middle" font-size="12" stroke="white" stroke-width="3" paint-order="stroke">7</text>
+<text x="340.00" y="244.00" text-anchor="middle" font-size="12" stroke="white" stroke-width="3" paint-order="stroke">6</text>
+<text x="400.00" y="184.00" text-anchor="middle" font-size="12" stroke="white" stroke-width="3" paint-order="stroke">9</text>
+<text x="460.00" y="224.00" text-anchor="middle" font-size="12" stroke="white" stroke-width="3" paint-order="stroke">7</text>
+<text x="520.00" y="164.00" text-anchor="middle" font-size="12" stroke="white" stroke-width="3" paint-order="stroke">10</text>
+<text x="580.00" y="84.00" text-anchor="middle" font-size="12" stroke="white" stroke-width="3" paint-order="stroke">14</text>
+<text x="640.00" y="164.00" text-anchor="middle" font-size="12" stroke="white" stroke-width="3" paint-order="stroke">10</text>
+<text x="700.00" y="144.00" text-anchor="middle" font-size="12" stroke="white" stroke-width="3" paint-order="stroke">11</text>
+<text x="760.00" y="84.00" text-anchor="middle" font-size="12" stroke="white" stroke-width="3" paint-order="stroke">14</text>
+<text x="820.00" y="124.00" text-anchor="middle" font-size="12" stroke="white" stroke-width="3" paint-order="stroke">12</text>
+<text x="880.00" y="184.00" text-anchor="middle" font-size="12" stroke="white" stroke-width="3" paint-order="stroke">9</text>
+<line x1="490.00" y1="70" x2="490.00" y2="370" stroke="#333" stroke-dasharray="3 4"/>
+<text x="490" y="430" text-anchor="middle" font-size="13">UTC date (MM-DD)</text>
+</g></svg>
